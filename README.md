@@ -1,11 +1,6 @@
 # FeignClient-OrderService
 
+curl --location --request POST 'http://localhost:8081/order/1'
 
 
-curl --location 'http://localhost:8080/inventory/' \
---header 'Content-Type: application/json' \
---data '{
-    "productId":1,
-    "quantity":6
-}
 '
